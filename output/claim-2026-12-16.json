@@ -1,14 +1,14 @@
 {
-  "player_id": "7416595125730213889",
+  "player_id": "7HAJCS",
   "region": "auto",
   "country_guess": "IN",
   "profile": {
-    "username": "Epstien_team",
-    "shortId": "953LEM",
-    "picUrl": "https://lh3.googleusercontent.com/a/ACg8ocKnxfKH0jWWYC7LKWEtNrGkmM-ko5nYMdIxi85A5SLIFbgFDw=s96-c",
-    "levelImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_playerlevel.png",
-    "rank": "Master I",
-    "rankImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_pvp_ranking_5_rating_1.png"
+    "username": "DhanTheeeMan",
+    "shortId": "7HAJCS",
+    "picUrl": null,
+    "levelImage": null,
+    "rank": null,
+    "rankImage": null
   },
   "resolved": {
     "region": "sa",
@@ -19,15 +19,27 @@
     {
       "skuId": "com.activision.callofduty.weekotov2_1m_0_0",
       "name": "DAILY GIFT",
-      "status": "PURCHASE_LIMIT_REACHED",
+      "status": "ACTIVE",
       "buyUrl": "https://order-sa.codashop.com/claim-freebie-reward",
-      "remaining": 0,
+      "remaining": 1,
       "limit": 1,
       "refreshRate": 86400.0,
-      "refreshAtUnix": 1797465599
+      "refreshAtUnix": 1797465600
     }
   ],
-  "ok": false,
-  "step": "select",
-  "error": "no claimable freebie: DAILY GIFT (PURCHASE_LIMIT_REACHED, remaining 0)"
+  "ok": true,
+  "claims": [
+    {
+      "skuId": "com.activision.callofduty.weekotov2_1m_0_0",
+      "name": "DAILY GIFT",
+      "ok": true,
+      "result_code": 0,
+      "result": "SUCCESS",
+      "response": {
+        "RESULT_CODE": 0,
+        "errorCode": "",
+        "errorMsg": ""
+      }
+    }
+  ]
 }
